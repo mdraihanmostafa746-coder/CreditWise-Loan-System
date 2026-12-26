@@ -143,7 +143,7 @@ The model will be evaluated using the following classification metrics:
 CreditWise-Loan-System/
 │
 ├── dataset/
-│   └── loan_data.csv
+│   └── loan_approval_data.csv
 │
 ├── notebooks/
 │   └── creditwise_loan_analysis.ipynb
