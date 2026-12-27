@@ -11,6 +11,7 @@ __pycache__/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
+.virtual_documents/
 
 # Environment variables and secrets
 .env
